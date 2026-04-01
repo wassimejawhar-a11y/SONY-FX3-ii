@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sony FX3 II | Official Release</title>
+<style>
+body{margin:0;font-family:-apple-system,Segoe UI,Roboto;background:#0b0d11;color:#fff}
+.container{max-width:1100px;margin:auto;padding:60px 20px}
+h1{font-size:56px;margin:10px 0}
+p{color:#bbb;line-height:1.7}
+.section{margin-top:50px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:#11151b;padding:18px;border-radius:10px;border:1px solid #222}
+button{margin-top:50px;padding:16px 28px;background:#fff;color:#000;border:none;border-radius:6px;cursor:pointer}
+#videoBox{display:none;text-align:center;margin-top:40px}
+img{max-width:320px;border-radius:10px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Sony FX3 II</h1>
+
+<p>
+Sony officially introduces the FX3 II — redefining compact cinema cameras. Built with cutting-edge imaging technology,
+this new generation pushes beyond current limitations, combining flagship performance, advanced AI processing,
+and cinema-grade workflows in a compact form factor designed for professionals.
+</p>
+
+<div class="section">
+<h2>Next-Generation Imaging</h2>
+<div class="grid">
+<div class="card"><b>Sensor:</b> 24.8MP Full-frame stacked Exmor RS</div>
+<div class="card"><b>Dynamic Range:</b> Up to 18+ stops</div>
+<div class="card"><b>Processing:</b> Dual BIONZ XR + AI unit</div>
+<div class="card"><b>Readout:</b> Ultra-fast, near global shutter performance</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Recording & Performance</h2>
+<div class="grid">
+<div class="card"><b>Open Gate:</b> 8.2K full sensor recording</div>
+<div class="card"><b>High Frame Rate:</b> 4K 120fps / 2K 240fps</div>
+<div class="card"><b>RAW Output:</b> 16-bit external RAW</div>
+<div class="card"><b>Codecs:</b> XAVC HS, All-I, RAW Light</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Burano-Inspired Features</h2>
+<div class="grid">
+<div class="card"><b>Electronic ND:</b> Motorized variable ND</div>
+<div class="card"><b>Color Science:</b> S-Cinetone II</div>
+<div class="card"><b>Monitoring:</b> Waveform, false color, vectorscope</div>
+<div class="card"><b>Workflow:</b> LUT pipeline + shutter angle</div>
+<div class="card"><b>Cooling:</b> Advanced thermal system</div>
+<div class="card"><b>Anamorphic:</b> Full de-squeeze tools</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Professional Features</h2>
+<div class="grid">
+<div class="card"><b>Media:</b> Dual CFexpress Type A</div>
+<div class="card"><b>Audio:</b> 32-bit float via XLR</div>
+<div class="card"><b>Connectivity:</b> Locking HDMI + USB-C PD</div>
+<div class="card"><b>Design:</b> Tally lights + brighter LCD</div>
+</div>
+</div>
+
+<button onclick="reveal()">Watch Official Teaser</button>
+
+<div id="videoBox"></div>
+
+</div>
+
+<script>
+function reveal(){
+const box=document.getElementById('videoBox');
+box.style.display='block';
+box.innerHTML="<h3>Loading official teaser...</h3>";
+
+setTimeout(()=>{
+box.innerHTML=`
+<h2>April Fool 😄</h2>
+<p>You really believed that? — Wassim</p>
+<img src="C15AFE11-52AC-4E3B-B40E-60488263BF70.jpeg">
+`;
+},2000);
+}
+</script>
+
+</body>
+</html>
